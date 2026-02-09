@@ -1,0 +1,12 @@
+# PyTorch with MPS support
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# TensorFlow with Metal support (optional)
+# tensorflow>=2.13.0
+# tensorflow-metal>=1.0.0
+
+# Additional dependencies
+numpy>=1.24.0
+matplotlib>=3.7.0
