@@ -20,7 +20,7 @@ Apple Silicon integrates **CPU, GPU, and Neural Engine** on the same chip with *
 
 ### Architecture Overview
 
-```text
+```
 +---------------------------------------------------+
 |              Apple Silicon (M1/M2/M3)             |
 |                                                   |
@@ -85,27 +85,27 @@ Apple Silicon integrates **CPU, GPU, and Neural Engine** on the same chip with *
 
 ### 1. Create Virtual Environment
 
-```bash
+```
 python3 -m venv venv
 source venv/bin/activate
 ```
 
 ### 2. Install PyTorch with MPS Support
 
-```bash
-pip install torch torchvision torchaudio
+```
+pip3 install torch torchvision torchaudio
 ```
 
 ### 3. (Optional) Install TensorFlow with Metal
 
-```bash
-pip install tensorflow tensorflow-metal
+```
+pip3 install tensorflow tensorflow-metal
 ```
 
 ### 4. Install Additional Dependencies
 
-```bash
-pip install numpy matplotlib
+```
+pip3 install numpy matplotlib
 ```
 
 ---
@@ -115,19 +115,19 @@ pip install numpy matplotlib
 ### PyTorch Benchmark
 
 **CPU Training:**
-```bash
-python benchmark_pytorch.py --device cpu
+```
+python3 benchmark_pytorch.py --device cpu
 ```
 
 **MPS (GPU) Training:**
-```bash
-python benchmark_pytorch.py --device mps
+```
+python3 benchmark_pytorch.py --device mps
 ```
 
 ### Compare Both
 
-```bash
-python benchmark_pytorch.py --device both
+```
+python3 benchmark_pytorch.py --device both
 ```
 
 ### Outputs
@@ -213,7 +213,7 @@ With Apple Silicon GPU acceleration, you get **real-time ML performance** withou
 
 ### MPS Not Available
 
-```python
+```
 # Check if MPS is available
 import torch
 print(f"MPS available: {torch.backends.mps.is_available()}")
@@ -228,7 +228,7 @@ print(f"MPS built: {torch.backends.mps.is_built()}")
 ### Out of Memory
 
 Reduce batch size in the benchmark script:
-```bash
+```
 python benchmark_pytorch.py --device mps --batch-size 64
 ```
 
