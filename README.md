@@ -12,6 +12,8 @@ This benchmark demonstrates:
 - **Neural network inference**
 - **Performance comparisons**: training time, throughput, memory usage
 
+![Demo](/demo.gif)
+
 ---
 
 ## Why CPU vs GPU Matters on Mac
